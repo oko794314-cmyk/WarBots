@@ -1,0 +1,13 @@
+{
+  "itemGroup.warbots": "War Bots",
+  "entity.warbots.soldier": "Боєць",
+  "entity.warbots.grenade": "Граната",
+  "item.warbots.grenade": "Граната",
+  "item.warbots.squad_call_friendly": "Виклик свого загону",
+  "item.warbots.squad_call_enemy": "Виклик ворожого загону",
+  "subtitles.warbots.rifle_shot": "Постріл",
+  "subtitles.warbots.mg_shot": "Черга з кулемета",
+  "subtitles.warbots.sniper_shot": "Постріл снайпера",
+  "subtitles.warbots.reload": "Перезарядка",
+  "subtitles.warbots.grenade_throw": "Кидок гранати"
+}

@@ -1,0 +1,33 @@
+{
+  "rifle_shot": {
+    "sounds": [
+      {"name": "minecraft:fireworks/blast1", "volume": 1.0, "pitch": 1.4},
+      {"name": "minecraft:fireworks/blast_far1", "volume": 1.0, "pitch": 1.5}
+    ],
+    "subtitle": "subtitles.warbots.rifle_shot"
+  },
+  "mg_shot": {
+    "sounds": [
+      {"name": "minecraft:fireworks/blast1", "volume": 0.9, "pitch": 1.7}
+    ],
+    "subtitle": "subtitles.warbots.mg_shot"
+  },
+  "sniper_shot": {
+    "sounds": [
+      {"name": "minecraft:fireworks/largeblast1", "volume": 1.0, "pitch": 1.2}
+    ],
+    "subtitle": "subtitles.warbots.sniper_shot"
+  },
+  "reload": {
+    "sounds": [
+      {"name": "minecraft:random/click", "volume": 0.8, "pitch": 1.4}
+    ],
+    "subtitle": "subtitles.warbots.reload"
+  },
+  "grenade_throw": {
+    "sounds": [
+      {"name": "minecraft:random/bow", "volume": 0.7, "pitch": 0.6}
+    ],
+    "subtitle": "subtitles.warbots.grenade_throw"
+  }
+}
